@@ -1,8 +1,8 @@
 # Sliding 15-Puzzle Blitz — Fastest Exact Solver
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
-[![rank](https://img.shields.io/badge/rank-anjayammar74--ship--it%2Fmakefun--puzzle--205-green)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
-[![reward](https://img.shields.io/badge/reward-anjayammar74--ship--it%2Fmakefun--puzzle--205-gold)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
+[![make.fun](https://make.fun/badge/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012.svg)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
+[![rank](https://make.fun/badge/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012/anjayammar74-ship-it/makefun-puzzle-205/rank.svg)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
+[![reward](https://make.fun/badge/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012/anjayammar74-ship-it/makefun-puzzle-205/reward.svg)](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012)
 
 Exact solver for the 4x4 sliding 15-puzzle: given a file of boards
 (4 lines each, tiles 0-15 with 0 as the blank), it writes the fewest
