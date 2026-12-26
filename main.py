@@ -601,8 +601,10 @@ def main():
     nums = list(map(int, data.split()))
     solve = make_solve(load_tables())
     answers = []
-    for i in range(0, len(nums) - 15, 16):
-        answers.append(str(solve(nums[i:i + 16])[0]))
+    # Each board is 4x4: 15 tiles plus the blank, read row-major.
+    BOARD_CELLS = 16
+    for i in range(0, len(nums) - (BOARD_CELLS - 1), BOARD_CELLS):
+        answers.append(str(solve(nums[i:i + BOARD_CELLS])[0]))
     text = "\n".join(answers) + ("\n" if answers else "")
     if out_path is None:
         sys.stdout.write(text)
